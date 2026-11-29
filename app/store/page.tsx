@@ -2,15 +2,15 @@
 
 
 
-export default async function store({id,title,price}:ProductsProps){
+export default  function store(){
 
+   
     
     return (
-        <div>
+        <main>
             <h2>This is the store</h2>
             <p>This is where all the products will be listed</p>
 
-            
-        </div>
+        </main>
     )
 }
