@@ -1,4 +1,4 @@
-1. reusable component Card (passed props from global page.tsx)
+1. reusable component Card (passed props from global page.tsx)-
 
 2.app routing(nav bar in layout.tsx,multiple routes)
 

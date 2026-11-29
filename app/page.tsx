@@ -5,7 +5,10 @@ export default function Home() {
     <div>
 
     <h2>Your own app baby...</h2>
-    <Card/>
+    <Card name="coffee" description="
+Lorem ipsum dolor sit amet."/>
+    <Card name="milk" description="
+Lorem ipsum dolor sit amet."/>
     </div>
   );
 }
