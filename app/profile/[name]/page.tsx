@@ -1,14 +1,16 @@
 
 
 const users=[
-        {id:1,name:"bobby",email:"bobby.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
-        {id:2,name:"deepak",email:"deepak.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
-        {id:3,name:"Leo",email:"leo.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
-        {id:4,name:"King",email:"king.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
+        {id:1,name:"bobby",age:20,email:"bobby.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
+        {id:1,name:"bobby",age:30,email:"bobby.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
+        {id:1,name:"bobby",age:40,email:"bobby.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
+        {id:2,name:"deepak",age:40,email:"deepak.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
+        {id:3,name:"Leo",age:23,email:"leo.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
+        {id:4,name:"King",age:45,email:"king.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
     ]
 
     type ProfilePageProps={
-        params:Promise<{name:string}>
+        params:Promise<{name:string,age:number}>
     }
 
     export default async function ProfilePage({params}:ProfilePageProps){
@@ -16,8 +18,9 @@ const users=[
         const pageparams=await params
 
 const username=pageparams.name
+const userage=pageparams.age
 
-const user=users.find((user)=>user.name.toLowerCase()===username.toLowerCase())
+const user=users.find((user)=>user.name.toLowerCase()===username.toLowerCase() && user.age.toString()===userage.toString())
 
 
 if(!user){

@@ -4,13 +4,12 @@
 
 3.client components Button and filterusers-
 
-4.loading component for local and global
+4.loading component for local and global-
 
-5.dynamic routes(multiple routes and nested routes)
+5.dynamic routes(multiple routes and nested routes)-
+(how come two different pages are used)
 
-
- 
- 6.server actions (functions that are called by the user on client side but are executed on the server side.next js keeps a public api open,and using this api we can call these actions)needs authentication though
+6.server actions (functions that are called by the user on client side but are executed on the server side.next js keeps a public api open,and using this api we can call these actions)needs authentication though
  
  
  
