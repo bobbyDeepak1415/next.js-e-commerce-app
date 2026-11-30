@@ -22,3 +22,22 @@
         {id:3,name:"Leo",email:"leo.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
         {id:4,name:"King",email:"king.deepak@gmail.com",bio:"Loem ipsum dolor sit amet consectetur adipisicing elit. Provident, corporis!"},
     ]
+
+
+<!-- 1. One simple auth component with an array of objects with names and emails and passwords
+
+2. Server action to fetch products on the server side
+
+3. Products page with filter products feature
+
+4. Cart and total amount feature
+
+5. Also dynamic routes for each product 
+
+6. Card component 
+
+7. Button component for all purposes 
+
+8. Global loading component 
+
+9. Security for the cart items info -->
