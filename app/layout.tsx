@@ -33,7 +33,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Link href='/sheriyans/classroom'>Classroom</Link>
         </nav>
         {children}</body>
-      <p className="mt-4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Porro eius id sint vero dolor voluptatum voluptatem, cumque maxime exercitationem vitae.</p>
+      {/* <p className="mt-4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Porro eius id sint vero dolor voluptatum voluptatem, cumque maxime exercitationem vitae.</p> */}
     </html>
   );
 }

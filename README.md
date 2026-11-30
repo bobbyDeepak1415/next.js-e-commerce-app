@@ -2,9 +2,10 @@
 
 2.app routing(nav bar in layout.tsx,multiple routes)-
 
-3.client components Button and filterusers
+3.client components Button and filterusers-
 
 4.loading component for local and global
+
 5.dynamic routes(multiple routes and nested routes)
 
 
