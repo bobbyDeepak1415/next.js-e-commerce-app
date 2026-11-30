@@ -1,5 +1,5 @@
 export default function loading(){
     return <div>
-        <h1>Loading products...</h1>
+        <h1>Loading...</h1>
     </div>
 }
