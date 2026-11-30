@@ -1,5 +1,5 @@
 'use server'
 
-export default function SomeAction(){
+export default async function SomeAction(){
     console.log("some action funtion is called")
 }
