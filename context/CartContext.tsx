@@ -4,6 +4,35 @@ import { createContext,useContext,useReducer,type ReactNode } from 'react'
 
 import {Product,CartItem } from '../types'
 
+
+type CartState={
+    items:CartItem[]
+}
+
+type CartAction=
+    | {type:"ADD_TO_CART";payload:Product}
+    | {type:"REMOVE_FROM_CART";payload:number}
+    | {type:"UPDATE_QUANTITY";payload:{id:number;quantity:number}}
+    | {type:"CLEAR_CART"}
+
+
+    const initialState:CartState={
+        items:[]
+    }
+
+
+    function cartReducer(state:CartState,action:CartAction):CartState{
+switch(action.type){
+case "ADD_TO_CART" :{
+
+}
+
+default :{
+    return state
+}
+}
+    }
+
 const CartContext = () => {
   return (
     <div>
@@ -13,3 +42,5 @@ const CartContext = () => {
 }
 
 export default CartContext
+
+
