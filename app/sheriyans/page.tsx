@@ -9,4 +9,5 @@ export default function sheriyans(){
        <button onClick={SomeAction}>Click</button>
         </div>
     )
+
 }
