@@ -25,6 +25,9 @@ type CartAction=
 switch(action.type){
 case "ADD_TO_CART" :{
 
+    const existingItem=state.items.find((item)=>item.id===action.payload.id)
+    const existingItems=state.items.find((item)=>item.id===action.payload.id)
+
 }
 
 default :{
