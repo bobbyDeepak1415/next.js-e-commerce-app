@@ -37,6 +37,12 @@ type CartAction=
                     }
                 }
 
+                return {
+                    ...state,items:[...state.items,{
+                        ...action.payload,quantity:1
+                    }]
+                }
+
             }
 
             default : 
