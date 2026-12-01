@@ -18,7 +18,7 @@ type CartAction=
 
 
 
-    const initialState:CartState{
+    const initialState:CartState={
         items:[]
     }
 
@@ -29,6 +29,13 @@ type CartAction=
             case "ADD_TO_CART":{
 
                 const existingItem=state.items.find((item)=>item.id===action.payload.id)
+
+
+                if(existingItem){
+                    return {
+                        ...state,items:state.items.map((item)=>item.id===action.payload.id ? {...item,quantity:item.quantity+1}:item)
+                    }
+                }
 
             }
 
