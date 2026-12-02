@@ -46,7 +46,7 @@ function cartReducer(state:CartState,action:CartAction):CartState{
 
 
             return {
-                ...state,items:
+                ...state,items:[]
             }
         }
     
