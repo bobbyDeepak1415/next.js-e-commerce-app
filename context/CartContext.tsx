@@ -20,4 +20,15 @@ type CartAction=
 
 function cartReducer(state:CartState,action:CartAction):CartState{
 
+
+    switch(action.type){
+        case "ADD_TO_CART" :{
+
+        }
+
+        default:{
+            return state
+        }
+    }
+
 }
