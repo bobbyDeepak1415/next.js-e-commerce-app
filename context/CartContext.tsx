@@ -33,13 +33,14 @@ function cartReducer(state:CartState,action:CartAction):CartState{
 
             if(existingItem){
                 return{
-                ...state,items:state.items.map((item)=>item.id===action.payload.id? {...item,quantity:item.quantity+1}:item)
+                    ...state,items:state.items.map((item)=>item.id===action.payload.id?{...item,quantity:item.quantity+1}:item)
                 }
             }
 
             return {
                 ...state,items:[...state.items,{...action.payload,quantity:1}]
             }
+            
         }
 
         case "REMOVE_FROM_CART":{
