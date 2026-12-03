@@ -47,7 +47,13 @@ function cartReducer(state:CartState,action:CartAction):CartState{
 
 
             return {
-                ...state,items:[]
+                ...state,items:state.items.filter((item)=>item.id!==action.payload)
+            }
+        }
+
+        case "UPDATE_QUANTITY":{
+            return{
+                ...state,items:state.items.map((item)=>item.id===action.payload.id ? {...item})
             }
         }
     
