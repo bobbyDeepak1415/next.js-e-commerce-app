@@ -1,7 +1,7 @@
 
 import { CartItem ,Product} from "@/types"
 import { Quantico } from "next/font/google"
-import { createContext } from "react"
+import { createContext, ReactNode, useContext, useReducer } from "react"
 
 
 
@@ -15,6 +15,12 @@ type CartAction=
 | {type:"UPDATE_CART",payload:{id:number,quantity:number}}
 | {type:"CLEAR_CART"}
 
+
+
+
+const initialState:CartState={
+    items:[]
+}
 
 function cartReducer(state:CartState,action:CartAction):CartState{
 
@@ -68,4 +74,28 @@ dispatch:React.Dispatch<CartAction>
 
 
 
-const CartContext=createContext<>(undefined)
+const CartContext=createContext<CartContextType | undefined>(undefined)
+
+
+export function CartProvider({children}:{children:ReactNode}){
+
+    const [state,dispatch]=useReducer(cartReducer,initialState)
+
+
+    return (
+        <CartContext.Provider value={{state,dispatch}}>
+{children}
+        </CartContext.Provider>
+    )
+
+}
+
+ export function useCart() {
+  const context = useContext(CartContext);
+
+  if (!context) {
+    throw new Error('useCart must be used within CartProvider');
+  }
+
+  return context;
+}
