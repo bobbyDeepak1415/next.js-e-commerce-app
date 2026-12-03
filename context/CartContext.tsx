@@ -53,7 +53,16 @@ function cartReducer(state:CartState,action:CartAction):CartState{
 
         case "UPDATE_QUANTITY":{
             return{
-                ...state,items:state.items.map((item)=>item.id===action.payload.id ? {...item})
+                ...state,items:state.items.map((item)=>item.id===action.payload.id ? {...item,quantity:action.payload.quantity} :item)
+            }
+        }
+
+
+        case "EMPTY_CART" :{
+            return {
+
+                ...state,items:[]
+                
             }
         }
     
