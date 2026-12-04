@@ -1,6 +1,6 @@
+'use client'
 
 import { CartItem ,Product} from "@/types"
-import { Quantico } from "next/font/google"
 import { createContext, ReactNode, useContext, useReducer } from "react"
 
 
@@ -48,11 +48,11 @@ function cartReducer(state:CartState,action:CartAction):CartState{
 
         case "UPDATE_CART" :{
             return {
-                ...state,items:state.items.map((item)=>item.id===action.payload.id?{...item,quantity:action.payload.quantity})
+                ...state,items:state.items.map((item)=>item.id===action.payload.id?{...item,quantity:action.payload.quantity}:item)
             }
         }
 
-        case 'CLEAR_CART' :{
+        case "CLEAR_CART" :{
             return {
                 items:[]
             }
